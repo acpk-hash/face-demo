@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  cm-faceid:
+    build: .
+    container_name: cm-faceid-demo
+    ports:
+      - "7860:7860"
+    restart: unless-stopped
+    environment:
+      - GRADIO_SERVER_NAME=0.0.0.0
+    volumes:
+      - ./data:/home/user/app/data
+      - /home/luck/xzy/BioVite_sim/lfw_dataset/lfw:/home/user/app/lfw_dataset/lfw:ro
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: cm-faceid-tunnel
+    restart: unless-stopped
+    command: tunnel run
+    environment:
+      - TUNNEL_TOKEN=${CLOUDFLARE_TUNNEL_TOKEN}
+    depends_on:
+      - cm-faceid

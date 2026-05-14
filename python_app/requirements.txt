@@ -1,0 +1,9 @@
+numpy>=1.21.0
+scikit-learn>=1.3.0
+torch>=2.0.0
+torchvision>=0.15.0
+facenet-pytorch>=2.5.3
+opencv-python-headless
+gradio>=4.0.0
+Pillow
+matplotlib

@@ -1,0 +1,11 @@
+target/
+Cargo.lock
+__pycache__/
+*.pyc
+.env
+*.npz
+*.pkl
+*.pth
+*.pt
+data/
+lfw_dataset/

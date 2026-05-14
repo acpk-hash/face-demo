@@ -1,0 +1,9 @@
+pub const K: usize = 3;
+pub const N: usize = 512;
+pub const L: usize = 2;
+pub const B: usize = 16;
+pub const W: usize = 4;
+pub const SCALE: f32 = 200.0;
+pub const THRESHOLD: f64 = 0.7;
+pub const DELTA_LOG: u32 = 45;
+pub const T_LOG: u32 = 19;
